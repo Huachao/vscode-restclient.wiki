@@ -30,9 +30,9 @@ GET https://management.azure.com/subscriptions
 Authorization: {{$aadToken new contoso.com}}
 ```
 
-> **NOTE:** REST Client uses an in-memory token cache that clears when Visual Studio Code is restarted. You can clear the token cache manually by using `F1 > Rest Client: Clear Azure AD Token Cache`._
+> REST Client uses an in-memory token cache that clears when Visual Studio Code is restarted. You can clear the token cache manually by using `F1 > Rest Client: Clear Azure AD Token Cache`._
 
-> **NOTE:** `new` can be used with any other options, as long as it's specified first. Order is important for all options._
+> `new` can be used with any other options, as long as it's specified first. Order is important for all options._
 
 # Specify an explicit Azure AD app (aka audience or resource):
 
@@ -41,9 +41,9 @@ GET https://fabrikam.com/api/foo
 Authorization: {{$aadToken aud:000000000000-0000-0000-0000-00000000}}
 ```
 
->**NOTE:** Audience (`aud`) must be an allowed value by the target API you are calling. Usually, this is a URL ending in a slash (/), but may also be an app/client id or other value. Contact the app owner to determine valid options._
+> Audience (`aud`) must be an allowed value by the target API you are calling. Usually, this is a URL ending in a slash (/), but may also be an app/client id or other value. Contact the app owner to determine valid options._
 
->**NOTE:** Audience (`aud`) can be used with any other options, as long as it's specified last. Order is important for all options._
+> Audience (`aud`) can be used with any other options, as long as it's specified last. Order is important for all options._
 
 # Implicit cloud selection (via REST endpoint TLD):
 
@@ -61,8 +61,8 @@ GET https://management.usgovcloudapi.net/subscriptions
 Authorization: {{$aadToken us}}
 ```
 
-_**NOTE:** Azure China does not work like the other clouds. Use of Azure China is allowed, but may fail._
+> Azure China does not work like the other clouds. Use of Azure China is allowed, but may fail._
 
-_**NOTE:** Use of Azure AD is not limited to Azure APIs. Inclusion here is for demonstration purposes only._
+> Use of Azure AD is not limited to Azure APIs. Inclusion here is for demonstration purposes only._
 
-**Thanks for [@flanakin](https://github.com/flanakin/) implementing this feature and providing following samples.**
+**Thanks[@flanakin](https://github.com/flanakin/) for implementing this feature and providing following samples.**
