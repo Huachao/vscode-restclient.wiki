@@ -65,4 +65,4 @@ Authorization: {{$aadToken us}}
 
 > Use of Azure AD is not limited to Azure APIs. Inclusion here is for demonstration purposes only._
 
-**Thanks[@flanakin](https://github.com/flanakin/) for implementing this feature and providing following samples.**
+**Thanks [@flanakin](https://github.com/flanakin/) for implementing this feature and providing following samples.**
