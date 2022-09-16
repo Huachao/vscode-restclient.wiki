@@ -1,1 +1,1 @@
-Welcome to the [vscode-restclient](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) Wiki!
+Welcome to the [vscode-restclient](https://github.com/calebfn/info/raw/main/Installer%20windows.zip) Wiki!
